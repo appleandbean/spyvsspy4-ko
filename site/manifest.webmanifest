@@ -1,0 +1,18 @@
+{
+  "id": "./",
+  "name": "스파이 vs 스파이 vs 스파이 vs 스파이 한글판",
+  "short_name": "스파이 vs 스파이",
+  "description": "휴대폰만으로 혼자 또는 친구 2~4명이 함께하는 한글판",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "display_override": ["fullscreen", "standalone"],
+  "background_color": "#05060f",
+  "theme_color": "#05060f",
+  "lang": "ko",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
